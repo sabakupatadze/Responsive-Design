@@ -1,0 +1,84 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.topleft {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+  background-color: #d9d1f5;
+  transform: translateX(-50%) translateY(-50%);
+}
+
+.bottomright {
+  position: absolute;
+  right: 0%;
+  bottom: 0%;
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+  background-color: #d9d1f5;
+  transform: translateX(50%) translateY(50%);
+}
+
+.main {
+  position: relative;
+  padding: 80px 60px;
+  border-radius: 30px;
+  width: 500px;
+  height: 300px;
+  background-color: rgb(35, 34, 69);
+}
+
+.text1 {
+  background-color: white;
+  width: 370px;
+  height: 30px;
+  border-radius: 30px;
+}
+
+.text2 {
+  margin-top: 20px;
+  background-color: rgb(178, 170, 218);
+  width: 270px;
+  height: 15px;
+  border-radius: 30px;
+}
+
+.text3 {
+  margin-top: 20px;
+  background-color: rgb(178, 170, 218);
+  width: 200px;
+  height: 15px;
+  border-radius: 30px;
+}
+
+.ball1 {
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translateX(30%) translateY(-30%);
+  background-color: rgb(251, 114, 123);
+  height: 150px;
+  width: 150px;
+  border-radius: 80px;
+}
+
+.ball2 {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  transform: translateX(30%) translateY(30%);
+  background-color: rgb(106, 82, 215);
+  height: 250px;
+  width: 250px;
+  border-radius: 50px;
+}
